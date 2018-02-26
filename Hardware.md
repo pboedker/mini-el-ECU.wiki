@@ -1,0 +1,1 @@
+This page covers both the vehicle hardware and the electronics hardware.
